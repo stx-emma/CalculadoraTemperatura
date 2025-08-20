@@ -8,7 +8,7 @@ def fahrenheit_a_celsius(fahrenheit):
 def kelvin_a_celsius(kelvin):
     return kelvin - 273.15
 
-# Colaborador 2: Añadir Celsius a Kelvin
+# Colaborador 2 Jorge Jiménez: Añadir Celsius a Kelvin
 def celsius_a_kelvin(celsius):
     return celsius + 273.15
 
